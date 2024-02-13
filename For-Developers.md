@@ -85,6 +85,10 @@ git push # will fail but will give you the right command, insert it below:
 Once the branch is pushed to GitHub, one can go ahead and make a pull request (PR).
 Till the PR is open, the new commits pushed to the `new-branch` will be listed in the PR.
 
+Once the PR is approved, one can go ahead and _merge_ it to the `main` branch.
+We recommend using "Squash and merge" for that.
+"Squash and merge" means all the commit from the current branch will be squashed into one and put on top of `main`.
+
 # Code formatting
 
 The code is automatically formatted using the [pre-commit tool](https://pre-commit.com/).
