@@ -16,6 +16,74 @@ See more in the [corresponding section](#enable-pre-commit-hooks).
 We first write a test that defines the desired behaviour of the code and then write code that passes that test.
 See more in the [corresponding section](#test-driven-development-tdd).
 
+# Git cheat sheet
+
+## The basics
+
+Probably the most often used git command is to check the status of the repository:
+
+```bash
+git status
+```
+It shows the current branch name, updated files, staged files, and files that Git does not track.
+
+To pull changes from the remote repository type:
+
+```bash
+git pull
+```
+
+To push changes to the remote repository type:
+```bash
+git push
+```
+
+## File tracking
+
+A new file put in the Git repository is not tracked by Git.
+You can check it by placing a new file in your repository and running:
+
+```bash
+git status
+```
+
+The first thing one needs to do is to _stage_ the file by running:
+```bash
+git add file
+```
+
+Once this is done, Git recognises the file as "new".
+The file is now considered "staged".
+The staged file(s) can further be committed to the git history by running:
+
+```bash
+git commit -m "The commit message."
+```
+
+After a file has been committed, Git starts tracking it.
+Any changes done to the file will be recognized and reported when calling `git status`.
+
+
+## Branches
+
+The `main` branch is the branch that usually contains the most recent changes and should (almost) never be modified directly.
+That means you should avoid doing `git push` in the local `main` branch.
+
+To introduce a new change one should ideally create a new branch and do the modifications there:
+
+```bash
+git checkout -b new-branch
+```
+
+Usually, one does a few commits to the `new-branch` and then pushes the branch to GitHub:
+
+```bash
+git push # will fail but will give you the right command, insert it below:
+<copy the command from git output>
+```
+
+Once the branch is pushed to GitHub, one can go ahead and make a pull request (PR).
+Till the PR is open, the new commits pushed to the `new-branch` will be listed in the PR.
 
 # Code formatting
 
