@@ -67,7 +67,7 @@ Any changes done to the file will be recognized and reported when calling `git s
 ## Branches
 
 The `main` branch is the branch that usually contains the most recent changes and should (almost) never be modified directly.
-That means you should avoid doing `git push` in the local `main` branch.
+That means you should avoid doing `git push` from the local `main` branch.
 
 To introduce a new change one should ideally create a new branch and do the modifications there:
 
